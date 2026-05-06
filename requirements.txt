@@ -1,0 +1,12 @@
+torch
+torchvision
+torchaudio
+datasets
+scikit-learn
+matplotlib
+pandas
+numpy
+tqdm
+jupyter
+notebook
+ipykernel

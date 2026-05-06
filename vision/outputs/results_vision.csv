@@ -1,0 +1,5 @@
+Model,Dataset,Accuracy,Loss,Parameter,Waktu_detik,Catatan
+ViT_patch4,Fashion-MNIST,0.799,0.58025380410254,274954,7.937821626663208,"Model utama Vision Transformer, patch size 4"
+CNN_Vision,Fashion-MNIST,0.884,0.32962799025699496,421642,5.004687786102295,"Model pembanding 1, CNN sederhana"
+MLP_Vision,Fashion-MNIST,0.859,0.4188783634454012,235146,4.023908853530884,"Model pembanding 2, MLP sederhana"
+ViT_patch7,Fashion-MNIST,0.802,0.5573073662817478,274954,5.893104314804077,"Variasi patch size Vision Transformer, patch size 7"

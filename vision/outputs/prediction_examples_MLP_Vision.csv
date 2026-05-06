@@ -1,0 +1,11 @@
+Model,Status,True Label,Predicted Label
+MLP_Vision,Benar,Ankle boot,Ankle boot
+MLP_Vision,Benar,Pullover,Pullover
+MLP_Vision,Benar,Trouser,Trouser
+MLP_Vision,Benar,Trouser,Trouser
+MLP_Vision,Benar,Shirt,Shirt
+MLP_Vision,Salah,Sandal,Sneaker
+MLP_Vision,Salah,Sneaker,Sandal
+MLP_Vision,Salah,Coat,Pullover
+MLP_Vision,Salah,Sandal,Sneaker
+MLP_Vision,Salah,Ankle boot,Sneaker

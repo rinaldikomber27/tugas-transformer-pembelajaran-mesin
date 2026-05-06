@@ -1,0 +1,11 @@
+Model,Status,True Label,Predicted Label
+ViT_patch7,Benar,Ankle boot,Ankle boot
+ViT_patch7,Benar,Pullover,Pullover
+ViT_patch7,Benar,Trouser,Trouser
+ViT_patch7,Benar,Trouser,Trouser
+ViT_patch7,Benar,Shirt,Shirt
+ViT_patch7,Salah,Coat,Pullover
+ViT_patch7,Salah,Sneaker,Sandal
+ViT_patch7,Salah,Coat,Pullover
+ViT_patch7,Salah,Sandal,Sneaker
+ViT_patch7,Salah,Ankle boot,Sneaker

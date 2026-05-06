@@ -1,0 +1,53 @@
+
+HASIL IMPLEMENTASI GITHUB NON-KLASIFIKASI
+
+Repository GitHub:
+https://github.com/Afrid1045/t5-text-summarization
+
+Jenis Tugas:
+Text Summarization
+
+Model:
+T5 Transformer / t5-small
+
+Alasan termasuk non-klasifikasi:
+Text summarization menghasilkan teks ringkasan sebagai output, bukan label kelas.
+
+INPUT AWAL:
+Machine learning is a branch of artificial intelligence that allows computers to learn patterns from data.
+Transformer models are one of the most important architectures in modern deep learning.
+They use an attention mechanism to understand relationships between tokens in a sequence.
+Transformers are widely used in natural language processing tasks such as translation, summarization,
+question answering, and text generation. In this experiment, a T5 Transformer model is used to summarize
+a long paragraph into a shorter version. This task is considered non-classification because the model does
+not produce a class label, but generates a new text output.
+
+OUTPUT RINGKASAN AWAL:
+Transformer models are one of the most important architectures in modern deep learning. they use an attention mechanism to understand relationships between tokens in a sequence.
+
+Waktu inference awal:
+0.4917 detik
+
+INPUT SETELAH MODIFIKASI:
+In this modified experiment, the input text is changed to discuss the implementation of Transformer models
+for student machine learning assignments. The assignment includes text classification, vision classification,
+and a non-classification GitHub project. For the non-classification task, text summarization is selected because
+it demonstrates how a Transformer can generate new text rather than only predict a category. The T5 model is used
+because it treats many natural language processing problems as text-to-text tasks.
+
+OUTPUT RINGKASAN SETELAH MODIFIKASI:
+the input text is changed to discuss the implementation of Transformer models. the assignment includes text classification, vision classification, and a non-classification GitHub project.
+
+Waktu inference setelah modifikasi:
+0.4693 detik
+
+Modifikasi yang dilakukan:
+1. Mengganti input teks.
+2. Menggunakan parameter max_length, min_length, dan num_beams untuk mengatur hasil ringkasan.
+3. Menyimpan output ke file hasil_summarization.txt.
+
+Analisis singkat:
+Model T5 mampu mengubah teks panjang menjadi ringkasan yang lebih pendek. Perubahan input menghasilkan
+ringkasan yang berbeda, sehingga terlihat bahwa model benar-benar memproses isi teks. Tugas ini berbeda
+dari klasifikasi karena model tidak memilih kelas seperti positif/negatif atau kategori gambar, melainkan
+menghasilkan urutan teks baru.

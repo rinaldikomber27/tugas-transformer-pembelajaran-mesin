@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+*.docx
+*.pdf
+
+text/data/
+vision/data/
+
+github_nonklasifikasi/t5-text-summarization/
+
+*.pt
+
+.ipynb_checkpoints/
+.DS_Store

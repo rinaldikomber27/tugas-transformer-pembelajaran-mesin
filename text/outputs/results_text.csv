@@ -1,0 +1,5 @@
+Model,Dataset,Accuracy,Loss,Parameter,Waktu_detik,Catatan
+Transformer_Text_maxlen128,IMDb Review Dataset,0.749,0.734748462215066,3262594,17.067432165145874,"Model utama Transformer, sequence length 128"
+LSTM_Text_maxlen128,IMDb Review Dataset,0.662,0.6714227627962828,3245698,13.5080406665802,"Model pembanding 1, LSTM, sequence length 128"
+CNN1D_Text_maxlen128,IMDb Review Dataset,0.768,0.4646424539387226,3227906,13.565027236938477,"Model pembanding 2, CNN 1D, sequence length 128"
+Transformer_Text_maxlen64,IMDb Review Dataset,0.685,0.9700247347354889,3254402,12.905229568481445,"Variasi sequence length Transformer, max_len 64"

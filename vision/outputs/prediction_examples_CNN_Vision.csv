@@ -1,0 +1,11 @@
+Model,Status,True Label,Predicted Label
+CNN_Vision,Benar,Ankle boot,Ankle boot
+CNN_Vision,Benar,Pullover,Pullover
+CNN_Vision,Benar,Trouser,Trouser
+CNN_Vision,Benar,Trouser,Trouser
+CNN_Vision,Benar,Shirt,Shirt
+CNN_Vision,Salah,Sneaker,Sandal
+CNN_Vision,Salah,Sandal,Sneaker
+CNN_Vision,Salah,Ankle boot,Sandal
+CNN_Vision,Salah,Coat,Shirt
+CNN_Vision,Salah,Dress,Coat

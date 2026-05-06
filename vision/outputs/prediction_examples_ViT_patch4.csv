@@ -1,0 +1,11 @@
+Model,Status,True Label,Predicted Label
+ViT_patch4,Benar,Ankle boot,Ankle boot
+ViT_patch4,Benar,Pullover,Pullover
+ViT_patch4,Benar,Trouser,Trouser
+ViT_patch4,Benar,Trouser,Trouser
+ViT_patch4,Benar,Shirt,Shirt
+ViT_patch4,Salah,Coat,Dress
+ViT_patch4,Salah,Sandal,Sneaker
+ViT_patch4,Salah,Pullover,Shirt
+ViT_patch4,Salah,Sandal,Sneaker
+ViT_patch4,Salah,Ankle boot,Sneaker
